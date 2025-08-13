@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1755066549 source:c:\users\haris\onedrive\desktop\_\m.e\day1\dsa_linked_list\main.c
+	<stdlib.h>
+	<stdio.h>
+	<assert.h>
+	"Header1.h"
+
+1755066547 c:\users\haris\onedrive\desktop\_\m.e\day1\dsa_linked_list\header1.h
+	<stdint.h>
+
+1755066545 source:c:\users\haris\onedrive\desktop\_\m.e\day1\dsa_linked_list\operations.c
+	<stdlib.h>
+	<assert.h>
+	"Header1.h"
+
+1755066549 source:c:\users\haris\onedrive\desktop\_\m.e\dsa\dsa_linked_list\main.c
+	<stdlib.h>
+	<stdio.h>
+	<assert.h>
+	"Header1.h"
+
+1755066547 c:\users\haris\onedrive\desktop\_\m.e\dsa\dsa_linked_list\header1.h
+	<stdint.h>
+
+1755066545 source:c:\users\haris\onedrive\desktop\_\m.e\dsa\dsa_linked_list\operations.c
+	<stdlib.h>
+	<assert.h>
+	"Header1.h"
+
